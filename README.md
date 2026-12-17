@@ -26,7 +26,6 @@ After each decision you rate how confident you are (`1–5`). You have **30 minu
 
 ## Privacy
 - Participation is **voluntary** and **anonymous**: we only use your participant ID, never your name or e-mail.
-- You can stop at any time, and you can ask us to delete your answers after the session by giving your ID.
 - Questions: Tomás Monteiro Marques (in the room).
 
 ## Links by participant ID
